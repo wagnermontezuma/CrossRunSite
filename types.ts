@@ -1,0 +1,16 @@
+
+export interface User {
+  id: string;
+  name: string;
+  email: string;
+  profilePictureUrl: string;
+}
+
+export interface Event {
+  id: string;
+  title: string;
+  date: string;
+  location: string;
+  description: string;
+  type: 'Treino' | 'Corrida';
+}
